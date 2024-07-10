@@ -6,3 +6,4 @@
 - 2024-07-08: wire up wallet connect
 - 2024-07-08: reduce contract size
 - 2024-07-10: fix royalty calculation
+- 2024-07-10: bump dependency versions
