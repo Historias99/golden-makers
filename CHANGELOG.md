@@ -7,3 +7,4 @@
 - 2024-07-08: reduce contract size
 - 2024-07-10: fix royalty calculation
 - 2024-07-10: bump dependency versions
+- 2024-07-11: add CI workflow
