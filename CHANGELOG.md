@@ -11,3 +11,4 @@
 - 2024-07-11: document deployment steps
 - 2024-07-11: improve error handling in deploy script
 - 2024-08-11: add frontend skeleton
+- 2024-08-12: reduce contract size
